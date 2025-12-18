@@ -1,0 +1,51 @@
+* {
+  background-color: #edcece;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1 {
+  text-align: center;
+  font-family: Georgia;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  background-color: #a88980;
+}
+
+.menu a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  background-color: #a88980;
+  padding: 6px 10px;
+  border-radius: 12px;
+}
+
+.menu a:hover {
+  color: #8b5e5e;
+  text-decoration: underline;
+}
+
+.perfil {
+  width: 250px;
+  height: 350px;
+  border-radius: 25%;
+  border: 5px solid white;
+  display: block;
+  margin: 20px auto;
+}
+
+#academica,
+#minha-historia,
+#redes,
+#cursos {
+  text-align: center;
+  color: black;
+  font-family: sans-serif;
+}
